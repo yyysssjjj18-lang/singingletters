@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-top: 30px;
+}
+
+.staff {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+
+    column-gap: 20px;
+    row-gap: 0;
+
+    width: 90%;
+    margin: 100px auto 0;
+    min-height: 100vh;
+    list-style: none;
+
+    background-image: repeating-linear-gradient(
+        to bottom,
+        black 0px 1px,
+        transparent 1px 8px,
+        black 8px 9px,
+        transparent 9px 16px,
+        black 16px 17px,
+        transparent 17px 24px,
+        black 24px 25px,
+        transparent 25px 32px,
+        black 32px 33px,
+        transparent 33px 90px
+    );
+
+    background-size: 100% 90px;
+    background-repeat: repeat-y;
+}
+
+.staff li {
+    position: relative;
+    display: flex;
+    flex: 0 0 auto;
+    align-items: flex-start;
+
+    width: max-content;
+    height: 90px;
+    gap: 5px;
+    padding-top: 5px;
+
+    list-style: none;
+    white-space: nowrap;
+}
+
+
+.note {
+    position: relative;
+    display: inline-block;
+    font-size: 16px;
+    line-height: 1;
+    white-space: nowrap;
+    transform-origin: left center;
+}
+
+.high {
+    top: 0px;
+}
+
+.mid {
+    top: 12px;
+}
+
+.low {
+    top: 24px;
+}
+
+.short {
+    transform: scaleX(0.7);
+}
+
+.medium {
+    transform: scaleX(1);
+}
+
+.long {
+    transform: scaleX(1.8);
+}
